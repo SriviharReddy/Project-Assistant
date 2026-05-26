@@ -1,0 +1,26 @@
+[project]
+name = "project-assistant"
+version = "0.1.0"
+description = "MVP RAG Project Assistant with DeepSeek V4 Flash, Ollama, and LangGraph Evaluator Loop."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.3.0",
+    "langgraph>=0.1.0",
+    "langchain-deepseek>=0.1.0",
+    "langchain-ollama>=0.1.0",
+    "langchain-chroma>=0.1.0",
+    "langchain-community>=0.3.0",
+    "streamlit>=1.35.0",
+    "tavily-python>=0.3.0",
+    "langchain-tavily>=0.1.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.0.0",
+    "protobuf<=3.20.3",
+    "pymupdf>=1.24.0"
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.4.0",
+]
