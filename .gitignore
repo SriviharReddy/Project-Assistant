@@ -21,3 +21,8 @@ chroma_db/
 .gemini/
 .system_generated/
 *.log
+
+# Private user documentation files
+docs/*
+!docs/.gitkeep
+
