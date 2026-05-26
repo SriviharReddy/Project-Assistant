@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local databases
+chroma_db/
+
+# Environment configurations and secrets
+.env
+.env.local
+.env.*.local
+
+# IDE and Agent configurations
+.vscode/
+.idea/
+.gemini/
+.system_generated/
+*.log
